@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T07:07:09.429Z",
+  "updatedAt": "2026-12-01T01:28:17.975Z",
   "H": {
     "books": [
       {
@@ -713,6 +713,13 @@
         "title": "海绵阅读法：如何吸收一本书的精华",
         "author": "李小墨",
         "coverUrl": "https://cdn.weread.qq.com/weread/cover/97/cpplatform_5txjkz3bgnbwaapw2icnnt/t6_cpplatform_5txjkz3bgnbwaapw2icnnt1695888230.jpg",
+        "isbn": "",
+        "source": "weread"
+      },
+      {
+        "title": "我和我不为人知的“瘾”",
+        "author": "侯小圣",
+        "coverUrl": "https://cdn.weread.qq.com/weread/cover/31/cpplatform_c4igwf63sayaoadet6p7sv/t6_cpplatform_c4igwf63sayaoadet6p7sv1767869309.jpg",
         "isbn": "",
         "source": "weread"
       },
@@ -1728,6 +1735,13 @@
         "title": "卡耐基人际沟通与为人处事",
         "author": "[美]戴尔·卡耐基",
         "coverUrl": "https://cdn.weread.qq.com/weread/cover/2/cpplatform_bif3ptartkuddbuj32bb7m/t6_cpplatform_bif3ptartkuddbuj32bb7m1745835445.jpg",
+        "isbn": "",
+        "source": "weread"
+      },
+      {
+        "title": "疗愈场",
+        "author": "琳内·麦克塔格特",
+        "coverUrl": "https://wfqqreader-1252317822.image.myqcloud.com/cover/915/34853915/t6_34853915.jpg",
         "isbn": "",
         "source": "weread"
       },
