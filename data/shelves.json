@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T06:38:28.184Z",
+  "updatedAt": "2026-12-04T07:37:39.994Z",
   "H": {
     "books": [
       {
@@ -1728,6 +1728,13 @@
         "title": "中国通史（上下册）",
         "author": "傅乐成",
         "coverUrl": "https://cdn.weread.qq.com/weread/cover/62/yuewen_25031485/t6_yuewen_250314851679552147.jpg",
+        "isbn": "",
+        "source": "weread"
+      },
+      {
+        "title": "自控力",
+        "author": "凯利·麦格尼格尔",
+        "coverUrl": "https://cdn.weread.qq.com/weread/cover/9/YueWen_837618/t6_YueWen_837618.jpg",
         "isbn": "",
         "source": "weread"
       },
