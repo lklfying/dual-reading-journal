@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T05:29:19.357Z",
+  "updatedAt": "2026-12-12T21:48:56.160Z",
   "H": {
     "books": [
       {
@@ -1763,6 +1763,13 @@
         "title": "福尔摩斯探案集（套装共8册）",
         "author": "[英]柯南·道尔",
         "coverUrl": "https://cdn.weread.qq.com/weread/cover/50/yuewen_41077357/t6_yuewen_410773571690969189.jpg",
+        "isbn": "",
+        "source": "weread"
+      },
+      {
+        "title": "煤气灯效应",
+        "author": "[美]罗宾·斯特恩",
+        "coverUrl": "https://cdn.weread.qq.com/weread/cover/13/cpplatform_n2mwdg1vmnszqjz2dipnkc/t6_cpplatform_n2mwdg1vmnszqjz2dipnkc1745563316.jpg",
         "isbn": "",
         "source": "weread"
       },
