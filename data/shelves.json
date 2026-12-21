@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T04:44:11.752Z",
+  "updatedAt": "2026-12-21T14:37:06.290Z",
   "H": {
     "books": [
       {
@@ -746,7 +746,7 @@
       },
       {
         "title": "哥儿",
-        "author": "夏目漱石",
+        "author": "[日]夏目漱石",
         "coverUrl": "https://cdn.weread.qq.com/weread/cover/55/YueWen_927221/t6_YueWen_927221.jpg",
         "isbn": "",
         "source": "weread"
@@ -788,14 +788,14 @@
       },
       {
         "title": "心",
-        "author": "夏目漱石",
+        "author": "[日]夏目漱石",
         "coverUrl": "https://wfqqreader-1252317822.image.myqcloud.com/cover/220/927220/t6_927220.jpg",
         "isbn": "",
         "source": "weread"
       },
       {
         "title": "少爷（果麦经典）",
-        "author": "夏目漱石",
+        "author": "[日]夏目漱石",
         "coverUrl": "https://cdn.weread.qq.com/weread/cover/82/YueWen_850812/t6_YueWen_850812.jpg",
         "isbn": "",
         "source": "weread"
