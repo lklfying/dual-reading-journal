@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-23T05:22:28.123Z",
+  "updatedAt": "2026-12-23T13:21:41.836Z",
   "H": {
     "books": [
+      {
+        "title": "我和我不为人知的“瘾”",
+        "author": "侯小圣",
+        "coverUrl": "https://cdn.weread.qq.com/weread/cover/31/cpplatform_c4igwf63sayaoadet6p7sv/t6_cpplatform_c4igwf63sayaoadet6p7sv1767869309.jpg",
+        "isbn": "",
+        "source": "weread"
+      },
       {
         "title": "创伤与解离",
         "author": "利奈特·S. 丹尼恰克 凯文·J. 康纳斯",
@@ -410,7 +417,7 @@
       },
       {
         "title": "超越自卑",
-        "author": "阿尔弗雷德·阿德勒",
+        "author": "[奥]阿尔弗雷德·阿德勒",
         "coverUrl": "https://cdn.weread.qq.com/weread/cover/83/YueWen_918887/t6_YueWen_918887.jpg",
         "isbn": "",
         "source": "weread"
@@ -713,13 +720,6 @@
         "title": "海绵阅读法：如何吸收一本书的精华",
         "author": "李小墨",
         "coverUrl": "https://cdn.weread.qq.com/weread/cover/97/cpplatform_5txjkz3bgnbwaapw2icnnt/t6_cpplatform_5txjkz3bgnbwaapw2icnnt1695888230.jpg",
-        "isbn": "",
-        "source": "weread"
-      },
-      {
-        "title": "我和我不为人知的“瘾”",
-        "author": "侯小圣",
-        "coverUrl": "https://cdn.weread.qq.com/weread/cover/31/cpplatform_c4igwf63sayaoadet6p7sv/t6_cpplatform_c4igwf63sayaoadet6p7sv1767869309.jpg",
         "isbn": "",
         "source": "weread"
       },
