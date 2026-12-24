@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-24T05:27:33.182Z",
+  "updatedAt": "2026-12-24T13:29:57.296Z",
   "H": {
     "books": [
+      {
+        "title": "为什么你总爱上同一种人",
+        "author": "廖嘉颖",
+        "coverUrl": "https://cdn.weread.qq.com/weread/cover/44/cpplatform_v817vp9ionzju54ml5rzjt/t6_cpplatform_v817vp9ionzju54ml5rzjt1796292390.jpg",
+        "isbn": "",
+        "source": "weread"
+      },
       {
         "title": "我和我不为人知的“瘾”",
         "author": "侯小圣",
@@ -178,6 +185,13 @@
         "source": "weread"
       },
       {
+        "title": "寂寞的频率",
+        "author": "[日]乙一",
+        "coverUrl": "https://cdn.weread.qq.com/weread/cover/4/YueWen_33704843/t6_YueWen_33704843.jpg",
+        "isbn": "",
+        "source": "weread"
+      },
+      {
         "title": "蛤蟆先生去看心理医生",
         "author": "罗伯特·戴博德",
         "coverUrl": "https://cdn.weread.qq.com/weread/cover/81/YueWen_35551088/t6_YueWen_35551088.jpg",
@@ -188,6 +202,20 @@
         "title": "人性的优点(卡耐基励志经典·英文原版)",
         "author": "[美]戴尔·卡耐基",
         "coverUrl": "https://cdn.weread.qq.com/weread/cover/47/3300012247/t6_3300012247.jpg",
+        "isbn": "",
+        "source": "weread"
+      },
+      {
+        "title": "正念的奇迹",
+        "author": "[法]一行禅师",
+        "coverUrl": "https://cdn.weread.qq.com/weread/cover/90/cpplatform_fybv5w768dvmh8qew42skq/t6_cpplatform_fybv5w768dvmh8qew42skq1783590601.jpg",
+        "isbn": "",
+        "source": "weread"
+      },
+      {
+        "title": "重要的“性”：给青年人的9堂性教育课",
+        "author": "[日]村濑幸浩",
+        "coverUrl": "https://cdn.weread.qq.com/weread/cover/89/cpplatform_6ykd5sf53xwuxoyy8rva2t/t6_cpplatform_6ykd5sf53xwuxoyy8rva2t1700206235.jpg",
         "isbn": "",
         "source": "weread"
       },
@@ -223,6 +251,13 @@
         "title": "活出生命的意义",
         "author": "[奥]维克多·弗兰克尔",
         "coverUrl": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_hsl2ccpugksluxgua2xm52/t6_cpplatform_hsl2ccpugksluxgua2xm521788261188.jpg",
+        "isbn": "",
+        "source": "weread"
+      },
+      {
+        "title": "欲望男女：脸红心跳故事集",
+        "author": "风茕子",
+        "coverUrl": "https://cdn.weread.qq.com/weread/cover/34/cpplatform_67qkamxkepnerhwnc2pdhg/t6_cpplatform_67qkamxkepnerhwnc2pdhg1783406257.jpg",
         "isbn": "",
         "source": "weread"
       },
@@ -713,34 +748,6 @@
         "title": "海绵阅读法：如何吸收一本书的精华",
         "author": "李小墨",
         "coverUrl": "https://cdn.weread.qq.com/weread/cover/97/cpplatform_5txjkz3bgnbwaapw2icnnt/t6_cpplatform_5txjkz3bgnbwaapw2icnnt1695888230.jpg",
-        "isbn": "",
-        "source": "weread"
-      },
-      {
-        "title": "为什么你总爱上同一种人",
-        "author": "廖嘉颖",
-        "coverUrl": "https://cdn.weread.qq.com/weread/cover/44/cpplatform_v817vp9ionzju54ml5rzjt/t6_cpplatform_v817vp9ionzju54ml5rzjt1796292390.jpg",
-        "isbn": "",
-        "source": "weread"
-      },
-      {
-        "title": "重要的“性”：给青年人的9堂性教育课",
-        "author": "[日]村濑幸浩",
-        "coverUrl": "https://cdn.weread.qq.com/weread/cover/89/cpplatform_6ykd5sf53xwuxoyy8rva2t/t6_cpplatform_6ykd5sf53xwuxoyy8rva2t1700206235.jpg",
-        "isbn": "",
-        "source": "weread"
-      },
-      {
-        "title": "寂寞的频率",
-        "author": "[日]乙一",
-        "coverUrl": "https://cdn.weread.qq.com/weread/cover/4/YueWen_33704843/t6_YueWen_33704843.jpg",
-        "isbn": "",
-        "source": "weread"
-      },
-      {
-        "title": "欲望男女：脸红心跳故事集",
-        "author": "风茕子",
-        "coverUrl": "https://cdn.weread.qq.com/weread/cover/34/cpplatform_67qkamxkepnerhwnc2pdhg/t6_cpplatform_67qkamxkepnerhwnc2pdhg1783406257.jpg",
         "isbn": "",
         "source": "weread"
       },
@@ -1572,7 +1579,7 @@
       },
       {
         "title": "国富论",
-        "author": "亚当·斯密",
+        "author": "[英]亚当·斯密",
         "coverUrl": "https://wfqqreader-1252317822.image.myqcloud.com/cover/985/650985/t6_650985.jpg",
         "isbn": "",
         "source": "weread"
@@ -1677,7 +1684,7 @@
       }
     ],
     "stats": {
-      "readingCount": 40
+      "readingCount": 41
     }
   },
   "Q": {
@@ -1784,6 +1791,13 @@
         "title": "福尔摩斯探案集（套装共8册）",
         "author": "[英]柯南·道尔",
         "coverUrl": "https://cdn.weread.qq.com/weread/cover/50/yuewen_41077357/t6_yuewen_410773571690969189.jpg",
+        "isbn": "",
+        "source": "weread"
+      },
+      {
+        "title": "毛泽东选集（全四卷）",
+        "author": "",
+        "coverUrl": "https://cdn.weread.qq.com/weread/cover/84/3300024284/t6_3300024284.jpg",
         "isbn": "",
         "source": "weread"
       },
@@ -2097,7 +2111,7 @@
       },
       {
         "title": "西线无战事（同名电影原著）（果麦经典）",
-        "author": "埃里希·玛丽亚·雷马克",
+        "author": "[德]埃里希·玛丽亚·雷马克",
         "coverUrl": "https://cdn.weread.qq.com/weread/cover/26/YueWen_35458083/t6_YueWen_35458083.jpg",
         "isbn": "",
         "source": "weread"
