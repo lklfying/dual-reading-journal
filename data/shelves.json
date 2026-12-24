@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:41:29.790Z",
+  "updatedAt": "2026-12-24T05:27:33.182Z",
   "H": {
     "books": [
       {
@@ -48,13 +48,6 @@
         "title": "无畏的勇气：“自我启发之父”阿德勒的生命哲学课",
         "author": "[日]岸见一郎",
         "coverUrl": "https://cdn.weread.qq.com/weread/cover/85/cpPlatform_rQFXdAvYGNkbSnWYkDiMgT/t6_cpPlatform_rQFXdAvYGNkbSnWYkDiMgT.jpg",
-        "isbn": "",
-        "source": "weread"
-      },
-      {
-        "title": "男人四十：以自在的心态善待自我",
-        "author": "孙郡锴",
-        "coverUrl": "https://cdn.weread.qq.com/weread/cover/52/YueWen_584654/t6_YueWen_584654.jpg",
         "isbn": "",
         "source": "weread"
       },
@@ -724,9 +717,23 @@
         "source": "weread"
       },
       {
+        "title": "为什么你总爱上同一种人",
+        "author": "廖嘉颖",
+        "coverUrl": "https://cdn.weread.qq.com/weread/cover/44/cpplatform_v817vp9ionzju54ml5rzjt/t6_cpplatform_v817vp9ionzju54ml5rzjt1796292390.jpg",
+        "isbn": "",
+        "source": "weread"
+      },
+      {
         "title": "重要的“性”：给青年人的9堂性教育课",
         "author": "[日]村濑幸浩",
         "coverUrl": "https://cdn.weread.qq.com/weread/cover/89/cpplatform_6ykd5sf53xwuxoyy8rva2t/t6_cpplatform_6ykd5sf53xwuxoyy8rva2t1700206235.jpg",
+        "isbn": "",
+        "source": "weread"
+      },
+      {
+        "title": "寂寞的频率",
+        "author": "[日]乙一",
+        "coverUrl": "https://cdn.weread.qq.com/weread/cover/4/YueWen_33704843/t6_YueWen_33704843.jpg",
         "isbn": "",
         "source": "weread"
       },
