@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-25T05:11:13.075Z",
+  "updatedAt": "2026-12-25T13:20:11.128Z",
   "H": {
     "books": [
+      {
+        "title": "越亲密，越致命：藏在亲密关系里的困局",
+        "author": "天才捕手计划主编",
+        "coverUrl": "https://cdn.weread.qq.com/weread/cover/98/cpplatform_4nkdyyspcc5rxlm4phxs84/t6_cpplatform_4nkdyyspcc5rxlm4phxs841740131565.jpg",
+        "isbn": "",
+        "source": "weread"
+      },
+      {
+        "title": "不要在想象的爱里沉沦",
+        "author": "小桃学姐",
+        "coverUrl": "https://cdn.weread.qq.com/weread/cover/49/cpplatform_c7hgsuygmpsgbngcrx4xhf/t6_cpplatform_c7hgsuygmpsgbngcrx4xhf1722930646.jpg",
+        "isbn": "",
+        "source": "weread"
+      },
       {
         "title": "为什么你总爱上同一种人",
         "author": "廖嘉颖",
@@ -195,6 +209,13 @@
         "title": "蛤蟆先生去看心理医生",
         "author": "罗伯特·戴博德",
         "coverUrl": "https://cdn.weread.qq.com/weread/cover/81/YueWen_35551088/t6_YueWen_35551088.jpg",
+        "isbn": "",
+        "source": "weread"
+      },
+      {
+        "title": "接纳：在坚硬的世界柔韧前行并拥抱无限可能",
+        "author": "艾希莉·戴维斯·布什",
+        "coverUrl": "https://wfqqreader-1252317822.image.myqcloud.com/cover/228/38778228/t6_38778228.jpg",
         "isbn": "",
         "source": "weread"
       },
