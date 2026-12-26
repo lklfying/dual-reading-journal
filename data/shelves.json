@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:39:43.438Z",
+  "updatedAt": "2026-12-26T21:32:09.253Z",
   "H": {
     "books": [
       {
@@ -769,6 +769,13 @@
         "title": "海绵阅读法：如何吸收一本书的精华",
         "author": "李小墨",
         "coverUrl": "https://cdn.weread.qq.com/weread/cover/97/cpplatform_5txjkz3bgnbwaapw2icnnt/t6_cpplatform_5txjkz3bgnbwaapw2icnnt1695888230.jpg",
+        "isbn": "",
+        "source": "weread"
+      },
+      {
+        "title": "那些难以启齿的瘾（轻纪实）",
+        "author": "大运河故事坞",
+        "coverUrl": "https://cdn.weread.qq.com/weread/cover/77/cpplatform_q5jq4bupx52xlqchrprajn/t6_cpplatform_q5jq4bupx52xlqchrprajn1779938033.jpg",
         "isbn": "",
         "source": "weread"
       },
