@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T04:56:21.079Z",
+  "updatedAt": "2026-12-27T12:52:03.616Z",
   "H": {
     "books": [
       {
@@ -356,6 +356,13 @@
         "title": "冥想：唤醒内心强大的力量",
         "author": "肖文键",
         "coverUrl": "https://cdn.weread.qq.com/weread/cover/1/cpPlatform_3300003214/t6_cpPlatform_3300003214.jpg",
+        "isbn": "",
+        "source": "weread"
+      },
+      {
+        "title": "那些难以启齿的瘾（轻纪实）",
+        "author": "大运河故事坞",
+        "coverUrl": "https://cdn.weread.qq.com/weread/cover/77/cpplatform_q5jq4bupx52xlqchrprajn/t6_cpplatform_q5jq4bupx52xlqchrprajn1779938033.jpg",
         "isbn": "",
         "source": "weread"
       },
@@ -769,13 +776,6 @@
         "title": "海绵阅读法：如何吸收一本书的精华",
         "author": "李小墨",
         "coverUrl": "https://cdn.weread.qq.com/weread/cover/97/cpplatform_5txjkz3bgnbwaapw2icnnt/t6_cpplatform_5txjkz3bgnbwaapw2icnnt1695888230.jpg",
-        "isbn": "",
-        "source": "weread"
-      },
-      {
-        "title": "那些难以启齿的瘾（轻纪实）",
-        "author": "大运河故事坞",
-        "coverUrl": "https://cdn.weread.qq.com/weread/cover/77/cpplatform_q5jq4bupx52xlqchrprajn/t6_cpplatform_q5jq4bupx52xlqchrprajn1779938033.jpg",
         "isbn": "",
         "source": "weread"
       },
